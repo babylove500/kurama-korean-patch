@@ -29,17 +29,21 @@
 
 ## 원본이 CHD 파일이라면 (BIN/CUE로 바꾸기)
 
-패치는 bin 파일에만 적용됩니다. 먼저 chdman으로 풀어 주세요. chdman은 [MAME](https://www.mamedev.org/release.html)에 들어 있습니다.
+패치는 bin 파일에만 적용됩니다. 먼저 [chdman.zip](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip)을 내려받아 압축을 풀고, 그 폴더에 chd 파일을 넣으세요.
 
-1. `C:\chd`처럼 **영어 이름 폴더**에 `chdman.exe`와 chd 파일을 넣고, chd 이름을 `disc1.chd`로 바꿉니다.
-2. 폴더 창의 주소 칸에 `cmd`를 치고 Enter를 누릅니다.
-3. 검은 창에 아래 명령을 붙여 넣고 Enter를 누릅니다.
+**방법 1. 더블클릭**
+
+`chd2cue.bat`을 더블클릭합니다. 검은 창이 저절로 닫히면 끝입니다. 폴더 안의 chd가 모두 바뀝니다.
+
+**방법 2. 터미널**
+
+폴더 창의 주소 칸에 `cmd`를 치고 Enter를 누른 다음, 아래 명령을 넣습니다. `디스크1`은 가진 파일 이름으로 바꾸세요.
 
 ```
-chdman extractcd -i disc1.chd -o disc1.cue
+chdman extractcd -i "디스크1.chd" -o "디스크1.cue"
 ```
 
-`disc1.bin`과 `disc1.cue`가 생기면 끝입니다. 디스크 2는 숫자만 2로 바꿔 똑같이 합니다.
+같은 폴더에 bin과 cue 파일이 생깁니다. 이 bin 파일에 패치를 적용하면 됩니다.
 
 <details>
 <summary><b>명령어로 적용할 때</b></summary>
