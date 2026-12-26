@@ -62,8 +62,8 @@ xdelta3 -d -s "원본 디스크1.bin" kurama_disc1_ko.xdelta "한글판 디스�
 
 | 적용 결과 | CRC32 | MD5 |
 |---|---|---|
-| 디스크 1 | `ad8e0643` | `6d48e1e4cb092d5ac477be0611968384` |
-| 디스크 2 | `932735c9` | `97d0301a58c75309bbe972925ee361a2` |
+| 디스크 1 | `a13a3a84` | `8b15f2a9714767631784ec23f6d0ef4e` |
+| 디스크 2 | `1cbdc4d6` | `9719e72fcab7f1e67c972cff5af24a6b` |
 
 </details>
 
