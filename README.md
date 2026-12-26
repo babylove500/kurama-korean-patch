@@ -1,45 +1,34 @@
-# 야마무라 미사 서스펜스 - 교토쿠라마산장 살인사건 한글패치 (3DO)
+# 야마무라 미사 서스펜스 - 교토쿠라마산장 살인사건 한글패치
 
-山村美紗サスペンス 京都鞍馬山荘殺人事件 (3DO, 1994, 디스크 2장)
+<img src="images/cover.jpg" width="480" alt="한글판 표지">
 
+3DO 추리 어드벤처 『山村美紗サスペンス 京都鞍馬山荘殺人事件』(1994, 디스크 2장)의 한글패치입니다.
+
+- 버전: 1.0 (2026년 12월 26일)
 - 제작과 번역: AI(Claude)
 - 번역 검수, 자막 싱크: 아애수
 
-이 저장소에는 **패치 파일과 설명만** 있습니다. 게임 파일은 들어 있지 않으며, 요청하셔도 드릴 수 없습니다.
+**패치 파일만 있습니다. 게임 파일은 들어 있지 않으며, 요청하셔도 드릴 수 없습니다.**
 
-## 파일
+## 내려받기
 
-| 파일 | 쓰는 곳 |
+| 디스크 | 패치 파일 |
 |---|---|
-| `kurama_disc1_ko.xdelta` | 디스크 1 |
-| `kurama_disc2_ko.xdelta` | 디스크 2 |
-
-## 필요한 원본
-
-일본판 원본 디스크의 bin 파일(섹터 2352바이트, 트랙 1개)이 필요합니다. Redump에 등록된 것과 같은 파일입니다. 아래 값과 같은지 먼저 확인하세요.
-
-| | 크기 | CRC32 | MD5 |
-|---|---|---|---|
-| 디스크 1 | 648,928,560 | `b4a0ced8` | `9073cb7fc2d198ad8d9275e477f24092` |
-| 디스크 2 | 768,998,160 | `d178e14e` | `5a978f62db8a0c0fe4d9b4cdb4feb592` |
+| 1 | [kurama_disc1_ko.xdelta](https://github.com/babylove500/kurama-korean-patch/raw/HEAD/kurama_disc1_ko.xdelta) |
+| 2 | [kurama_disc2_ko.xdelta](https://github.com/babylove500/kurama-korean-patch/raw/HEAD/kurama_disc2_ko.xdelta) |
 
 ## 적용 방법
 
 1. xdelta 패치 프로그램(예: Delta Patcher, xdelta UI)을 준비합니다.
-2. 원본 bin 파일과 같은 번호의 패치 파일을 고릅니다.
+2. 원본 bin 파일과 디스크 번호가 같은 패치 파일을 고릅니다.
 3. 새 파일로 저장합니다. 원본은 지우지 말고 따로 보관하세요.
-4. 디스크 2도 똑같이 합니다.
-5. cue 파일을 메모장으로 열어, 안에 적힌 bin 파일 이름을 새로 만든 파일 이름으로 바꿉니다.
+4. cue 파일을 메모장으로 열어, 안에 적힌 bin 파일 이름을 새 파일 이름으로 바꿉니다.
+5. 디스크 2도 똑같이 합니다.
 
-명령어로 할 때:
+`checksum mismatch` 오류가 나오면 원본 파일이 다르거나 디스크 번호가 바뀐 것입니다.
 
-```
-xdelta3 -d -s "원본 디스크1.bin" kurama_disc1_ko.xdelta "한글판 디스크1.bin"
-```
-
-`checksum mismatch` 오류가 나오면 원본 파일이 다르거나 디스크 번호가 바뀐 것입니다. 이 패치는 xdelta3 3.1.0으로 적용해 확인했습니다.
-
-### 원본이 chd 파일일 때
+<details>
+<summary><b>원본이 chd 파일일 때</b></summary>
 
 패치는 bin 파일에만 적용됩니다. chdman으로 풀고, 패치한 뒤 다시 묶으세요.
 
@@ -48,18 +37,48 @@ chdman extractcd -i 원본.chd -o 원본.cue -ob 원본.bin
 chdman createcd -i 한글판.cue -o 한글판.chd
 ```
 
-## 적용 결과
+</details>
 
-| | CRC32 | MD5 |
+<details>
+<summary><b>명령어로 적용할 때</b></summary>
+
+xdelta3 3.1.0으로 확인했습니다.
+
+```
+xdelta3 -d -s "원본 디스크1.bin" kurama_disc1_ko.xdelta "한글판 디스크1.bin"
+```
+
+</details>
+
+<details>
+<summary><b>파일 확인용 값 (크기, CRC32, MD5)</b></summary>
+
+원본은 일본판 디스크의 bin 파일(섹터 2352바이트, 트랙 1개)이며, Redump에 등록된 것과 같습니다.
+
+| 원본 | 크기 | CRC32 | MD5 |
+|---|---|---|---|
+| 디스크 1 | 648,928,560 | `b4a0ced8` | `9073cb7fc2d198ad8d9275e477f24092` |
+| 디스크 2 | 768,998,160 | `d178e14e` | `5a978f62db8a0c0fe4d9b4cdb4feb592` |
+
+| 적용 결과 | CRC32 | MD5 |
 |---|---|---|
-| 디스크 1 | `92e685db` | `848e31e94207ca082bbec2d614ff179f` |
-| 디스크 2 | `b7e67d5c` | `431318fce28d1b02b56766544131d295` |
+| 디스크 1 | `ad8e0643` | `6d48e1e4cb092d5ac477be0611968384` |
+| 디스크 2 | `932735c9` | `97d0301a58c75309bbe972925ee361a2` |
 
-## 확인한 환경
-
-RetroArch(Opera 코어)에서 처음부터 엔딩까지 확인했습니다. 3DO 실기에서는 확인하지 못했습니다.
+</details>
 
 ## 알아 둘 점
 
+- RetroArch(Opera 코어)에서 처음부터 엔딩까지 확인했습니다. 3DO 실기에서는 확인하지 못했습니다.
 - 레벨 5까지는 디스크 1, 레벨 6부터는 디스크 2입니다. 디스크 1이 끝나면 저장한 뒤 디스크 2로 이어서 하세요.
-- 미니게임의 GAME, EXPLAIN, END 단추는 원본 그대로 영어입니다.
+- 미니게임의 GAME, EXPLAIN, END는 원본 그대로 영어입니다.
+
+## 작업 내역
+
+<img src="images/work.png" width="640" alt="작업 내역">
+
+## 비교 화면
+
+<img src="images/screens.jpg" width="640" alt="원본과 한글판 게임 화면 비교">
+
+<img src="images/pictures.jpg" width="640" alt="그림 속 글자 비교">
