@@ -19,10 +19,10 @@
 
 ## 적용 방법
 
-1. xdelta 패치 프로그램(예: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases))을 준비합니다.
-2. 원본 bin 파일과 디스크 번호가 같은 패치 파일을 고릅니다.
-3. **Delta Patcher는 설정에서 `Backup original file`을 먼저 켜세요.** 켜지 않으면 원본 bin이 지워지고 한글판으로 바뀝니다. 켜고 적용하면 원본은 남고, 이름 끝에 `PATCHED`가 붙은 새 파일이 생깁니다.
-4. cue 파일을 메모장으로 열어, 안에 적힌 bin 파일 이름을 새 파일 이름으로 바꿉니다.
+1. [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)를 준비합니다.
+2. **원본 bin 파일을 다른 곳에 복사해 둡니다.** 패치하면 원본 bin이 한글판으로 바뀝니다.
+3. 원본 bin 파일과, 디스크 번호가 같은 패치 파일을 골라 적용합니다.
+4. 파일 이름이 그대로라서 cue 파일은 고치지 않고 쓰면 됩니다.
 5. 디스크 2도 똑같이 합니다.
 
 `checksum mismatch` 오류가 나오면 원본 파일이 다르거나 디스크 번호가 바뀐 것입니다.
@@ -34,7 +34,7 @@
 
 ```
 chdman extractcd -i 원본.chd -o 원본.cue -ob 원본.bin
-chdman createcd -i 한글판.cue -o 한글판.chd
+chdman createcd -i 원본.cue -o 한글판.chd
 ```
 
 </details>
@@ -42,7 +42,7 @@ chdman createcd -i 한글판.cue -o 한글판.chd
 <details>
 <summary><b>명령어로 적용할 때</b></summary>
 
-xdelta3 3.1.0으로 확인했습니다.
+xdelta3 3.1.0으로 확인했습니다. 새 파일이 생기므로, cue 파일에 적힌 bin 이름을 새 이름으로 바꿔야 합니다.
 
 ```
 xdelta3 -d -s "원본 디스크1.bin" kurama_disc1_ko.xdelta "한글판 디스크1.bin"
