@@ -19,9 +19,9 @@
 
 ## 적용 방법
 
-1. xdelta 패치 프로그램(예: Delta Patcher, xdelta UI)을 준비합니다.
+1. xdelta 패치 프로그램(예: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases))을 준비합니다.
 2. 원본 bin 파일과 디스크 번호가 같은 패치 파일을 고릅니다.
-3. 새 파일로 저장합니다. 원본은 지우지 말고 따로 보관하세요.
+3. **Delta Patcher는 설정에서 `Backup original file`을 먼저 켜세요.** 켜지 않으면 원본 bin이 지워지고 한글판으로 바뀝니다. 켜고 적용하면 원본은 남고, 이름 끝에 `PATCHED`가 붙은 새 파일이 생깁니다.
 4. cue 파일을 메모장으로 열어, 안에 적힌 bin 파일 이름을 새 파일 이름으로 바꿉니다.
 5. 디스크 2도 똑같이 합니다.
 
