@@ -27,17 +27,19 @@
 
 `checksum mismatch` 오류가 나오면 원본 파일이 다르거나 디스크 번호가 바뀐 것입니다.
 
-<details>
-<summary><b>원본이 chd 파일일 때</b></summary>
+## 원본이 CHD 파일이라면 (BIN/CUE로 바꾸기)
 
-패치는 bin 파일에만 적용됩니다. chdman으로 풀고, 패치한 뒤 다시 묶으세요.
+패치는 bin 파일에만 적용됩니다. 먼저 chdman으로 풀어 주세요. chdman은 [MAME](https://www.mamedev.org/release.html)에 들어 있습니다.
+
+1. `C:\chd`처럼 **영어 이름 폴더**에 `chdman.exe`와 chd 파일을 넣고, chd 이름을 `disc1.chd`로 바꿉니다.
+2. 폴더 창의 주소 칸에 `cmd`를 치고 Enter를 누릅니다.
+3. 검은 창에 아래 명령을 붙여 넣고 Enter를 누릅니다.
 
 ```
-chdman extractcd -i 원본.chd -o 원본.cue -ob 원본.bin
-chdman createcd -i 원본.cue -o 한글판.chd
+chdman extractcd -i disc1.chd -o disc1.cue
 ```
 
-</details>
+`disc1.bin`과 `disc1.cue`가 생기면 끝입니다. 디스크 2는 숫자만 2로 바꿔 똑같이 합니다.
 
 <details>
 <summary><b>명령어로 적용할 때</b></summary>
