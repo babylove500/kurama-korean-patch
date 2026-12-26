@@ -19,17 +19,19 @@
 
 ## 적용 방법
 
-1. [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)를 준비합니다.
+원본이 chd 파일이라면 먼저 [아래 방법](#chd-파일을-bincue로-바꾸기)으로 bin 파일을 만드세요.
+
+1. [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)를 내려받습니다.
 2. **원본 bin 파일을 다른 곳에 복사해 둡니다.** 패치하면 원본 bin이 한글판으로 바뀝니다.
-3. 원본 bin 파일과, 디스크 번호가 같은 패치 파일을 골라 적용합니다.
-4. 파일 이름이 그대로라서 cue 파일은 고치지 않고 쓰면 됩니다.
+3. Delta Patcher에서 원본 bin 파일과 디스크 번호가 같은 패치 파일을 골라 적용합니다.
+4. bin 파일 이름이 그대로이므로 cue 파일은 고치지 않아도 됩니다.
 5. 디스크 2도 똑같이 합니다.
 
 `checksum mismatch` 오류가 나오면 원본 파일이 다르거나 디스크 번호가 바뀐 것입니다.
 
-## 원본이 CHD 파일이라면 (BIN/CUE로 바꾸기)
+## CHD 파일을 BIN/CUE로 바꾸기
 
-패치는 bin 파일에만 적용됩니다. 먼저 [chdman.zip](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip)을 내려받아 압축을 풀고, 그 폴더에 chd 파일을 넣으세요.
+패치는 bin 파일에만 적용됩니다. [chdman.zip](https://github.com/anzz1/DotUI-X/files/11522389/chdman.zip)을 내려받아 압축을 풀고, 그 폴더에 chd 파일을 넣으세요.
 
 **방법 1. 더블클릭**
 
@@ -37,16 +39,16 @@
 
 **방법 2. 터미널**
 
-폴더 창의 주소 칸에 `cmd`를 치고 Enter를 누른 다음, 아래 명령을 넣습니다. `디스크1`은 가진 파일 이름으로 바꾸세요.
+폴더 창의 주소 칸에 `cmd`를 치고 Enter를 누른 다음, 아래 명령을 넣습니다. `disc1`은 가지고 있는 파일 이름으로 바꾸세요.
 
 ```
-chdman extractcd -i "디스크1.chd" -o "디스크1.cue"
+chdman extractcd -i "disc1.chd" -o "disc1.cue"
 ```
 
 같은 폴더에 bin과 cue 파일이 생깁니다. 이 bin 파일에 패치를 적용하면 됩니다.
 
 <details>
-<summary><b>명령어로 적용할 때</b></summary>
+<summary><b>패치를 명령어로 적용할 때</b></summary>
 
 xdelta3 3.1.0으로 확인했습니다. 새 파일이 생기므로, cue 파일에 적힌 bin 이름을 새 이름으로 바꿔야 합니다.
 
@@ -78,6 +80,7 @@ xdelta3 -d -s "원본 디스크1.bin" kurama_disc1_ko.xdelta "한글판 디스�
 - RetroArch(Opera 코어)에서 처음부터 엔딩까지 확인했습니다. 3DO 실기에서는 확인하지 못했습니다.
 - 레벨 5까지는 디스크 1, 레벨 6부터는 디스크 2입니다. 디스크 1이 끝나면 저장한 뒤 디스크 2로 이어서 하세요.
 - 미니게임의 GAME, EXPLAIN, END는 원본 그대로 영어입니다.
+- 비공식 한글패치이며, 게임 저작권은 원저작권자에게 있습니다. 패치를 적용한 게임 파일은 배포하지 마세요.
 
 ## 작업 내역
 
