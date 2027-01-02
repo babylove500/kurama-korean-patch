@@ -21,7 +21,7 @@
 
 **두 디스크가 모두 바뀌었습니다.**
 
-<img src="images/update_1.1.png" width="640" alt="오프닝 로고 원본과 한글판 비교">
+<img src="images/update_1.1.png" width="640" alt="오프닝 로고 1.0과 1.1 비교">
 
 <img src="images/subtitles_1.1.png" width="640" alt="간판과 이름표 자막 1.0과 1.1 비교">
 
