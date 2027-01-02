@@ -110,6 +110,15 @@ xdelta3 -d -s "원본 디스크1.bin" kurama_disc1_ko.xdelta "한글판 디스�
 - 패치 기반 언어: 일본어
 - 한글화 작업에 도움 주신 분: **하스피** 님, **killamax** 님 감사드립니다
 
+### 이전 버전 내려받기
+
+| 디스크 | 패치 파일 | 버전 |
+|---|---|---|
+| 1 | [kurama_disc1_ko.xdelta](https://github.com/babylove500/kurama-korean-patch/raw/80557445656dc236dd261d50f86741aed0ae92fc/kurama_disc1_ko.xdelta) | 1.0 |
+| 2 | [kurama_disc2_ko.xdelta](https://github.com/babylove500/kurama-korean-patch/raw/80557445656dc236dd261d50f86741aed0ae92fc/kurama_disc2_ko.xdelta) | 1.0 |
+
+처음이라면 [1.1](#내려받기)을 받으세요. 1.0도 원본 bin 파일에 적용합니다.
+
 ### 작업 내역
 
 <img src="images/work.png" width="640" alt="작업 내역">
